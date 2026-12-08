@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-aks: Azure Kubernetes Service model.
 //!
 //! Real implementation: clusters, nodes, validation.

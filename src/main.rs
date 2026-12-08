@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-aks — CLI over the Aks entity store.
 //!
 //! Commands per entity (cluster (Cluster), node (Node)):
