@@ -1,6 +1,6 @@
 ---
 name: sigmaos-aks-maintenance
-description: Maintain SigmaOS-aks (system): Azure Kubernetes Service model.
+description: "Maintain SigmaOS-aks (system): Azure Kubernetes Service model."
 ---
 
 # SigmaOS-aks Maintenance & Parity Skill
