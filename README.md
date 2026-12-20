@@ -1,6 +1,6 @@
 # SigmaOS-aks
 
-GitHub description is a placeholder; component scope remains unclassified.
+Azure Kubernetes Service model.
 
 - **Category:** Unclassified
 - **Engine:** unknown
