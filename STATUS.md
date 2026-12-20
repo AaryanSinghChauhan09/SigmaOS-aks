@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** Azure Kubernetes Service model.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-aks` · Version `0.1.0` · Kind `unknown` · Category `Unclassified`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
