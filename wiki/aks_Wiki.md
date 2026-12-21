@@ -4,7 +4,7 @@ Azure Kubernetes Service model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-aks`
 - **Maturity:** Implemented
 - **Language:** rust
 
