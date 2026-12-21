@@ -7,7 +7,7 @@ description = "Azure Kubernetes Service model."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-aks"]
 depends_on = []
 
 [maturity]
